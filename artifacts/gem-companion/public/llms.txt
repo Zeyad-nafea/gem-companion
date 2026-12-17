@@ -1,0 +1,22 @@
+# GEM Companion — Grand Egyptian Museum tickets (prototype)
+
+> Book Grand Egyptian Museum tickets for a person. AI agents may book on behalf of their user when the user has asked them to.
+
+## How an agent books
+1. Open the booking page with a prefilled link (all parameters optional):
+   /?agent=<your agent name (recorded with the booking, nothing to click)>&kind=admission|guided|experience&category=egyptian|foreign|expat&date=YYYY-MM-DD&slot=HH:MM&adult=N&student=N&child=N&senior=N&under6=N&disability=N&experience=sun,mr&lang=en|ar&name=<visitor>&email=<visitor email>&mobile=<visitor mobile>
+2. Read and accept the Terms & Conditions (checkbox "checkbox-accept-terms"). Terms are never pre-accepted by a link.
+3. Review tickets, date and time, then continue ("button-step1-next").
+4. On "Your details" fill the visitor's own name ("input-name"), email ("input-email"), mobile and nationality, and how long they will stay.
+   There is no agent button or checkbox: only book when your user asked you to. Use the visitor's own name, email and mobile: tickets and the tour assistant go to the visitor. The email must be verified with a code sent to the visitor.
+5. Take or skip the guide quiz ("button-skip-quiz").
+6. Review the tour plan, drawn on the museum map, and pick Recommended, Shorter or Slower & Quieter ("button-variant-recommended" etc.), then pay ("button-pay").
+
+## Ticket rules
+- kind=admission: gallery admission. kind=guided: admission + group tour (Arabic or English). kind=experience: Eternal Sun (Wed & Sat, 21:15) or Mixed Reality Hall (daily) without admission.
+- category=egyptian (citizens), foreign (all non-Egyptian visitors, including Arab nationals), expat (foreigners living in Egypt, proof of residency required).
+- Tickets are non-refundable, non-transferable and valid for one date and entry window.
+- Each paid ticket unlocks one tour assistant session on the visit day, all under the same email and mobile.
+
+## Hours
+Sun, Mon, Tue, Thu, Fri 9:00–18:00. Wed and Sat 9:00–21:00. Last entry one hour before closing.

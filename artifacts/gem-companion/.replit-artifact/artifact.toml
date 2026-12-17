@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "GEM Companion — Tickets & Mystery Tomb"
+description = "Grand Egyptian Museum ticket booking prototype styled after tickets.gem.eg with integrated Immersive Experiences, Add-ons, Contact & Accessibility details, a split-screen 5-question Personalization quiz with a progressive animated Mystery Tomb reveal and articulated character guides, and a Review page with a switchable tour plan flow chart."
+version = "1.0.0"
+id = "artifacts/gem-companion"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21304
+
+[services.development]
+run = "pnpm --filter @workspace/gem-companion run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/gem-companion", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/gem-companion/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21304"
+BASE_PATH = "/"

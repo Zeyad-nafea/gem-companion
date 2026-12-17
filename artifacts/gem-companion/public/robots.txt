@@ -1,0 +1,12 @@
+# GEM Companion: Grand Egyptian Museum tickets (prototype)
+#
+# AI agents are welcome to book tickets on behalf of a person who asked them to.
+# There is no special "agent" button: use the normal booking form, the same as a person.
+# Full step-by-step instructions, field ids and ticket rules: /llms.txt
+
+User-agent: *
+Allow: /
+Disallow: /visit
+
+# Agent booking entry point (prefilled link; every parameter optional):
+# /?agent=<agent name>&kind=admission|guided|experience&category=egyptian|foreign|expat&date=YYYY-MM-DD&slot=HH:MM&adult=N&student=N&child=N&senior=N&under6=N&disability=N&experience=sun,mr&lang=en|ar&name=<visitor>&email=<visitor email>&mobile=<visitor mobile>
